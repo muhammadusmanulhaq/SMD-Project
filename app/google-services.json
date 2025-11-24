@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297758543962",
+    "project_id": "smd-health-7588",
+    "storage_bucket": "smd-health-7588.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297758543962:android:41450e8a5a88f759ca0863",
+        "android_client_info": {
+          "package_name": "com.example.smdproject2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApDILTToAvLqD00D5S0uYyxcmD_3mC26o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
